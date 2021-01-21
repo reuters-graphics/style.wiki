@@ -1,1 +1,1 @@
-Welcome to the style wiki!
+[Style resources](https://github.com/reuters-graphics/style/wiki/Style-resources)
